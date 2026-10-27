@@ -1,0 +1,140 @@
+{
+  "algorithm": "SHA256",
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 58,
+      "sha256": "777104bc2c0f1825d17584fb35068bb0942ca391d4d168ea9bbe07e019cce653"
+    },
+    {
+      "path": "CHAIN_OF_CUSTODY_TEMPLATE.txt",
+      "size": 598,
+      "sha256": "920bde5752a31e34f79a20fe7131050eaa4475f237671d30113b1e5288beeb6f"
+    },
+    {
+      "path": "README_CORE_RU.md",
+      "size": 12423,
+      "sha256": "9c985fc8f1390b1dea2a74e6c306a81e05b6458b7108b4d6b5fb171454c9f3c5"
+    },
+    {
+      "path": "README_RU.md",
+      "size": 12624,
+      "sha256": "15ec02d64a06c67132e5a2cb872521d54968df43dc72a1ec9aa1c06227480d92"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 70,
+      "sha256": "669f46c49e02b127a162fe4d3450f5313f22978d1a85341e5f8537aa28ecfdc7"
+    },
+    {
+      "path": "start_windows.cmd",
+      "size": 456,
+      "sha256": "ada7ae2d94426ffe04d28e55ccc2773f91ff1d0a9aa25ab287ecfd9fcd4eaec1"
+    },
+    {
+      "path": "tests/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_web.py",
+      "size": 6877,
+      "sha256": "a05409a6a5d139f2540339e9288f2d07ec58386457eaa059fd95edf4b31c90b9"
+    },
+    {
+      "path": "tests/test_wfi.py",
+      "size": 6066,
+      "sha256": "9ef1711c4e61d0587c7a861ef9b19da1b750cafa84d0cd60ffe69e813dc8a20a"
+    },
+    {
+      "path": "tools/evaluate.py",
+      "size": 2041,
+      "sha256": "781db134edb3a26ea55d3685b8e60b10189fdfd70bcb2a0c2aa4f7bff2d55b30"
+    },
+    {
+      "path": "validation/browser-checks.json",
+      "size": 889,
+      "sha256": "bfdcdd3c6c0f44d60959f62f012f8c6c0bc9b277b0f82f97e13099fdaa8c626c"
+    },
+    {
+      "path": "validation/interface-preview.png",
+      "size": 106972,
+      "sha256": "aa7e0a5ae8b547497b35d763ffd1821fe154bf165a631f8b98ce0190554c322a"
+    },
+    {
+      "path": "validation/results.json",
+      "size": 341,
+      "sha256": "bb6864905a085de4eccaf5e3e250cdbf6216d7d0e95c06c92f7cd2a3fe20317d"
+    },
+    {
+      "path": "validation/test-results.txt",
+      "size": 2775,
+      "sha256": "923bf5391f3a01e2d0d9f81fd1bd632e26e1dfbedf2e9a38168c03f1a02dc7e4"
+    },
+    {
+      "path": "wfi/__init__.py",
+      "size": 23,
+      "sha256": "1cb25cf367d9ea1eb9a9d1307c25b1d14d7fe75545407547bf791d76df6dd989"
+    },
+    {
+      "path": "wfi/__main__.py",
+      "size": 1501,
+      "sha256": "50e3afcb5dd866f03b1d48d494217c1630f7df6fa75b24f7af3777df125315c6"
+    },
+    {
+      "path": "wfi/analyze.py",
+      "size": 10526,
+      "sha256": "07de4b149e6262624139152d2880653ec95b0311c8989f34d3f7e7cf8be91e69"
+    },
+    {
+      "path": "wfi/collect.py",
+      "size": 4491,
+      "sha256": "ff6ee48308892abdb1584265dd088789a239c95958ba50811482178907218574"
+    },
+    {
+      "path": "wfi/common.py",
+      "size": 335,
+      "sha256": "8cffe4bdd0cbdfb88d5bb548d93366c2efe770ff106a2570a492614c13148b8e"
+    },
+    {
+      "path": "wfi/fixtures.py",
+      "size": 1595,
+      "sha256": "7f1676615fd0a91abca4024b774a1fc37ef3489e6db22edc0bb1abc5eb1e2eb1"
+    },
+    {
+      "path": "wfi/integrity.py",
+      "size": 1353,
+      "sha256": "7e43ec6d87bb337496c5fa67023ec4214886bba145f572a6f2114789b56fe8de"
+    },
+    {
+      "path": "wfi/static/app.js",
+      "size": 15801,
+      "sha256": "f260ad42178c06f05d6e81f3c90c75a5a368872ee4decd170e2257e9047e0606"
+    },
+    {
+      "path": "wfi/static/background.jpg",
+      "size": 14642,
+      "sha256": "7d82667d7f9cd67af8dfc5a3964d298214cdf134abed8bc4c54aab11921be903"
+    },
+    {
+      "path": "wfi/static/favicon.svg",
+      "size": 177,
+      "sha256": "b75c0abb0df2c0a4affd4b1c55cffdca51e4a676d0752b43c0524b5306d974ad"
+    },
+    {
+      "path": "wfi/static/index.html",
+      "size": 12773,
+      "sha256": "b3ce18983e2989f70eedd672e5b1f83c94e6d946a1edacfb87b2c2a909ea71f1"
+    },
+    {
+      "path": "wfi/static/style.css",
+      "size": 22806,
+      "sha256": "cff6e056d21acffecef0d5c1badabc84a2b6c5a0cc49932e2004be21f9f0938d"
+    },
+    {
+      "path": "wfi/web.py",
+      "size": 14128,
+      "sha256": "b3a842e57818fa34c8eaaa4790aecca48134bfee80f7aff85fad20fedb564245"
+    }
+  ]
+}

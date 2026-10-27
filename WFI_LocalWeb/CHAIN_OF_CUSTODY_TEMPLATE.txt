@@ -1,0 +1,15 @@
+LOCAL CASE RECORD — complete manually before authorized live collection
+Case identifier:
+Operator and authorization reference:
+Owner-approved scope and purpose:
+Start and finish UTC:
+Host identifier recorded with permission:
+Tool version and Python version:
+Exact collection command:
+Privileges and errors observed:
+Evidence storage location and access controls:
+Manifest SHA256 recorded separately in a trusted record:
+Transfers (UTC, from, to, person, hashes before and after):
+Retention and authorized disposal date:
+
+This template is not a completed custody record or proof of authorization.

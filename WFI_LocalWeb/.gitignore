@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+data/
+work/
+case_real*/
+report_real*/

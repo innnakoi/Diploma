@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-21",
+  "browser": "Codex in-app browser",
+  "dataset": "synthetic healthy fixture, 7 timeline records",
+  "checks": [
+    "Empty workspace and demo creation through the UI",
+    "Dashboard: 7 records, 3 sources, 5 review flags, synthetic mode badge",
+    "Timeline source filter Registry: 2 matching rows",
+    "Record detail dialog renders complete description as text",
+    "SHA256 verification via UI returned ok true and no issues",
+    "CSV download button produced browser download confirmation",
+    "Reload restored the stored case and the session access key",
+    "Desktop layout visually inspected and full page screenshot retained"
+  ],
+  "limits": [
+    "No real Windows Event Logs, Registry values or Prefetch collected",
+    "Live collector integration uses mocked APIs",
+    "Mobile layout implemented with CSS breakpoints but not browser-tested"
+  ]
+}

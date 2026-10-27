@@ -1,0 +1,43 @@
+test_bad_request_and_missing_case (test_web.WebTests.test_bad_request_and_missing_case) ... ok
+test_busy_rejected (test_web.WebTests.test_busy_rejected) ... ok
+test_case_path_validation (test_web.WebTests.test_case_path_validation) ... ok
+test_demo_summary (test_web.WebTests.test_demo_summary) ... ok
+test_exports (test_web.WebTests.test_exports) ... ok
+test_filter_search_source_flag_date (test_web.WebTests.test_filter_search_source_flag_date) ... ok
+test_filtered_csv_formula_guard (test_web.WebTests.test_filtered_csv_formula_guard) ... ok
+test_foreign_origin_rejected (test_web.WebTests.test_foreign_origin_rejected) ... ok
+test_host_rebinding_rejected (test_web.WebTests.test_host_rebinding_rejected) ... ok
+test_import_preserves_source (test_web.WebTests.test_import_preserves_source) ... ok
+test_invalid_import_rejected (test_web.WebTests.test_invalid_import_rejected) ... ok
+test_live_requires_consent (test_web.WebTests.test_live_requires_consent) ... ok
+test_missing_and_malformed_demos (test_web.WebTests.test_missing_and_malformed_demos) ... ok
+test_no_token_no_data (test_web.WebTests.test_no_token_no_data) ... ok
+test_pagination (test_web.WebTests.test_pagination) ... ok
+test_static_and_csp (test_web.WebTests.test_static_and_csp) ... ok
+test_tamper_blocks_export (test_web.WebTests.test_tamper_blocks_export) ... ok
+test_unknown_export_rejected (test_web.WebTests.test_unknown_export_rejected) ... ok
+test_consent_precedes_access (test_wfi.Tests.test_consent_precedes_access) ... ok
+test_csv_guard (test_wfi.Tests.test_csv_guard) ... ok
+test_delete (test_wfi.Tests.test_delete) ... ok
+test_entity_rejected (test_wfi.Tests.test_entity_rejected) ... ok
+test_extra (test_wfi.Tests.test_extra) ... ok
+test_ground_truth (test_wfi.Tests.test_ground_truth) ... ok
+test_html_escape (test_wfi.Tests.test_html_escape) ... ok
+test_invalid_channel (test_wfi.Tests.test_invalid_channel) ... ok
+test_malformed (test_wfi.Tests.test_malformed) ... ok
+test_missing (test_wfi.Tests.test_missing) ... ok
+test_mocked_live_permission_failures (test_wfi.Tests.test_mocked_live_permission_failures) ... ok
+test_mocked_live_success (test_wfi.Tests.test_mocked_live_success) ... ok
+test_naive_rejected (test_wfi.Tests.test_naive_rejected) ... ok
+test_no_overwrite (test_wfi.Tests.test_no_overwrite) ... ok
+test_output_is_separate (test_wfi.Tests.test_output_is_separate) ... ok
+test_repeat (test_wfi.Tests.test_repeat) ... ok
+test_report_integrity (test_wfi.Tests.test_report_integrity) ... ok
+test_tamper (test_wfi.Tests.test_tamper) ... ok
+test_traversal (test_wfi.Tests.test_traversal) ... ok
+test_utc (test_wfi.Tests.test_utc) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 15.868s
+
+OK
