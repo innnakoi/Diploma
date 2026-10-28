@@ -1,3 +1,4 @@
 # Diploma
-To launch the site run teh command
+To launch the site run thecommand
+
 python -m wfi.web
